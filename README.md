@@ -1,6 +1,6 @@
-# Olá, eu sou a Amanda Isabela! 👋👩🏻‍💻
+# Olá, eu sou a Amanda Alves! 👋👩🏻‍💻
 
-Sou estudante do curso tecnólogo em Análise e Desenvolvimento de Sistemas. Tenho foco em construir soluções estruturadas e eficientes, priorizando o entendimento profundo da arquitetura do código e dos fundamentos das tecnologias, em vez de recorrer a atalhos ou soluções *low-code*. 
+Sou estudante de Análise e Desenvolvimento de Sistemas. Tenho foco em construir soluções estruturadas e eficientes, priorizando o entendimento profundo da arquitetura do código e dos fundamentos das tecnologias. 
 
 Acredito que o caminho do aprendizado técnico sólido é o melhor preparo para as demandas reais do mercado.
 
